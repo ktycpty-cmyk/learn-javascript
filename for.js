@@ -42,3 +42,17 @@ console.log("원본 배열:" , resceneMembers)
 // 이름이 4글자 이상인 멤버만 필터링
 const filteredMembers = resceneMembers.filter((member) => member.length >=4)
 console.log("🚀 ~ filteredMembers:", filteredMembers)
+
+// find: 배열안의 요소들 중에서 특정 조건을 
+
+/**
+ * some/every: 배열안의 요소들 중에서 특정 조건을 만족하는 요소가 있는지 여부 리턴
+ * some: 배열의 요소 중 하나라도 조건을 만족하면 ture, 그렇지 않으면 false리턴
+ * every: 배열의 모든 요소가 조건을 만족해야만 true, 그렇지 않으면false리턴
+ */
+const someMember = resceneMembers.some((member) => member.length >=4)
+console.log("🚀 ~ someMember:", someMember)
+
+const everyMember = resceneMembers.every((member) => member.length >=4)
+console.log("🚀 ~ everyMember:", everyMember)
+
