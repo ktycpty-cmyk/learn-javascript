@@ -42,8 +42,9 @@ console.log("원본 배열:" , resceneMembers)
 // 이름이 4글자 이상인 멤버만 필터링
 const filteredMembers = resceneMembers.filter((member) => member.length >=4)
 console.log("🚀 ~ filteredMembers:", filteredMembers)
-
-// find: 배열안의 요소들 중에서 특정 조건을 
+// find: 배열안의 요소들 중에서 특정 조건을 만족하는 첫번째 요소를 리턴 / 조건을 만족하는 요소가 없으면 undefined 리턴
+const findMember = resceneMembers.find((member) => member.length >= 10)
+console.log("🚀 ~ findMember:", findMember)
 
 /**
  * some/every: 배열안의 요소들 중에서 특정 조건을 만족하는 요소가 있는지 여부 리턴
@@ -56,3 +57,8 @@ console.log("🚀 ~ someMember:", someMember)
 const everyMember = resceneMembers.every((member) => member.length >=4)
 console.log("🚀 ~ everyMember:", everyMember)
 
+// spread syntax: 배열이나 객체를 개별요소로 분해하거나 결합 할 때 사용
+
+// 배열 복사
+const copyResceneMembers = [...resceneMembers]
+console.log("🚀 ~ copyResceneMembers:", copyResceneMembers)
